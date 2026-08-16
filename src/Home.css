@@ -1,11 +1,27 @@
 .heroimage {
+    position: relative;
     width: 100%;
-    height: calc(100vh - 60px);
+    height: calc(110vh - 10px);
     overflow: hidden;
+    /* cursor: crosshair; */
 }
 
 .heroimage img {
+    position: absolute;
+    inset: 0;
     width: 100%;
-    height: 160%;
+    height: 100%;
     object-fit: cover;
+    user-select: none;
+    pointer-events: none;
+}
+
+.image-two {
+    z-index: 1;
+    
+}
+
+.image-one {
+    z-index: 2;
+    transition: clip-path 0.1s ease-in-out;
 }
